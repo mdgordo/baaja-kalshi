@@ -1,0 +1,9 @@
+# Yahoo Finance prices: kept locally, not redistributed
+raw/prices/*
+!raw/prices/universe.csv
+
+.venv/
+out/_rerun/
+__pycache__/
+*.png
+.DS_Store
