@@ -1,24 +1,24 @@
 (a) contrasts, % value change for dp 0->1
               contrast spec  gamma    se  p_hc1  p_placebo  N  n_placebo
-renew_dev - pipelines  raw  0.758 4.090  0.853      0.843 43        185
-renew_dev - pipelines  mkt  0.374 4.583  0.935      0.908 43        185
-renew_dev - pipelines full  2.437 3.362  0.469      0.481 43        185
-       clean - fossil  raw  3.890 6.712  0.562      0.622 43        185
-       clean - fossil  mkt  2.414 8.166  0.768      0.719 43        185
-       clean - fossil full  3.047 6.257  0.626      0.508 43        185
- renew_dev - upstream  raw 10.219 5.448  0.061      0.070 43        185
- renew_dev - upstream  mkt  9.451 6.412  0.141      0.081 43        185
- renew_dev - upstream full 11.710 4.081  0.004      0.000 43        185
+renew_dev - pipelines  raw  1.912 3.995  0.632      0.573 43        185
+renew_dev - pipelines  mkt  1.391 4.372  0.750      0.724 43        185
+renew_dev - pipelines full  3.460 3.298  0.294      0.276 43        185
+       clean - fossil  raw  5.282 6.461  0.414      0.422 43        185
+       clean - fossil  mkt  3.281 7.651  0.668      0.562 43        185
+       clean - fossil full  3.665 5.769  0.525      0.416 43        185
+ renew_dev - upstream  raw 10.834 5.159  0.036      0.054 43        185
+ renew_dev - upstream  mkt  9.793 5.981  0.102      0.065 43        185
+ renew_dev - upstream full 11.942 3.765  0.002      0.000 43        185
 
 (b) solar, dropping days
-  mkt  drop=none               gamma=  -5.5 se= 10.3 N=43
-  mkt  drop=11-09,11-10        gamma=   6.9 se=  6.6 N=41
-  mkt  drop=12-01              gamma= -13.6 se=  9.8 N=42
-  mkt  drop=11-09,11-10,12-01  gamma=   0.8 se=  5.2 N=40
-  full drop=none               gamma=  -7.2 se=  8.6 N=43
-  full drop=11-09,11-10        gamma=   3.5 se=  5.1 N=41
-  full drop=12-01              gamma= -13.3 se=  8.8 N=42
-  full drop=11-09,11-10,12-01  gamma=  -0.6 se=  4.9 N=40
+  mkt  drop=none               gamma=  -3.5 se=  9.5 N=43
+  mkt  drop=11-09,11-10        gamma=   7.9 se=  6.5 N=41
+  mkt  drop=12-01              gamma= -10.2 se=  9.4 N=42
+  mkt  drop=11-09,11-10,12-01  gamma=   3.0 se=  5.7 N=40
+  full drop=none               gamma=  -5.8 se=  7.9 N=43
+  full drop=11-09,11-10        gamma=   4.0 se=  5.3 N=41
+  full drop=12-01              gamma= -10.9 se=  8.2 N=42
+  full drop=11-09,11-10,12-01  gamma=   0.7 se=  5.2 N=40
 
 (c) Dec 1 window vs same clock window on other days (market-model AR, %)
      window       unit     ar  sd_same_time      z  share_ge_abs  n_days

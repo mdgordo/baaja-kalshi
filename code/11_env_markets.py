@@ -113,9 +113,9 @@ for t, label in THIN:
 R, L = pd.DataFrame(res), pd.DataFrame(liq)
 R.to_csv(OUT / "env_markets.csv", index=False); L.to_csv(OUT / "env_liquidity.csv", index=False)
 pd.concat(daily).to_csv(OUT / "env_daily.csv", index=False)
-page["est"] = [{k: (None if isinstance(v, float) and np.isnan(v) else (round(v, 3) if isinstance(v, float) else v))
+page["est"] = [{k: (None if isinstance(v, float) and np.isnan(v) else (round(v, 4) if isinstance(v, float) else v))
                 for k, v in r.items()} for r in R.drop(columns="label").to_dict("records")]
-page["liq"] = [{k: (None if isinstance(v, float) and np.isnan(v) else (round(v, 3) if isinstance(v, float) else v))
+page["liq"] = [{k: (None if isinstance(v, float) and np.isnan(v) else (round(v, 4) if isinstance(v, float) else v))
                 for k, v in r.items() if k != "rule"} for r in L.to_dict("records")]
 (OUT / "env_page_data.json").write_text(json.dumps(page, separators=(",", ":"), ensure_ascii=False))
 pd.set_option("display.width", 240); pd.set_option("display.max_columns", 30)

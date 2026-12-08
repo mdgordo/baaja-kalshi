@@ -1,83 +1,83 @@
 GROUP gammas (% value change for dp 0->1):
-           gamma             se             p_placebo            
-spec        full  mkt  raw full   mkt   raw      full   mkt   raw
-unit                                                             
-datacenter   9.8  7.3  7.8  3.7   2.5   4.3      0.02  0.04  0.04
-geothermal   4.6  6.1  6.8  4.2   4.0   5.4      0.39  0.26  0.19
-grid         1.6  4.0  5.5  3.8   4.8   8.3      0.63  0.31  0.26
-lng         -3.5 -1.6 -2.4  4.7   9.3   7.2      0.52  0.82  0.69
-mining       3.0 -0.2  2.1  8.8   8.9   9.5      0.72  0.98  0.79
-pipelines    3.4  4.4  4.3  2.8   4.2   4.0      0.19  0.11  0.12
-renew_dev    5.9  4.7  5.1  2.3   2.5   3.2      0.05  0.13  0.11
-solar       -7.2 -5.5 -3.4  8.6  10.3  12.2      0.19  0.35  0.65
-upstream    -5.8 -4.7 -5.1  2.7   6.1   5.1      0.06  0.31  0.26
+           gamma             se            p_placebo            
+spec        full  mkt  raw full  mkt   raw      full   mkt   raw
+unit                                                            
+datacenter   9.6  7.1  7.9  3.7  2.4   4.1      0.01  0.04  0.04
+geothermal   4.5  5.8  6.8  4.0  3.8   5.0      0.36  0.25  0.16
+grid         0.5  2.6  4.5  3.7  4.7   7.7      0.89  0.50  0.35
+lng         -3.0 -1.4 -2.5  4.3  8.6   6.6      0.51  0.81  0.71
+mining       1.9 -1.3  1.8  8.0  8.2   8.7      0.81  0.92  0.82
+pipelines    2.7  3.7  3.6  2.7  3.9   3.8      0.28  0.19  0.19
+renew_dev    6.2  5.1  5.5  2.3  2.4   3.1      0.02  0.10  0.06
+solar       -5.8 -3.5 -0.7  7.9  9.5  11.6      0.26  0.56  0.92
+upstream    -5.7 -4.7 -5.3  2.5  5.7   4.8      0.05  0.28  0.24
 
 FIRMS/ETFs (full spec):
 unit      group  gamma    se  p_hc1  p_placebo
- PWR       grid   5.26  6.21   0.40       0.29
-MYRG       grid   5.16  5.02   0.30       0.39
- GEV       grid  -4.58  5.39   0.40       0.41
- ETN       grid   1.73  3.86   0.65       0.61
-HUBB       grid   0.47  2.11   0.82       0.90
- WMB  pipelines   4.46  4.24   0.29       0.17
- KMI  pipelines   1.56  3.39   0.64       0.58
-  ET  pipelines   0.62  1.88   0.74       0.79
- DTM  pipelines   7.13  2.94   0.02       0.03
- LNG        lng  -1.14  4.56   0.80       0.75
-  VG        lng -11.12  5.22   0.03       0.18
-NEXT        lng   1.85  6.86   0.79       0.82
- XOP   upstream  -5.83  2.68   0.03       0.06
-FSLR      solar  -3.61  7.30   0.62       0.54
- NXT      solar  -1.70  7.11   0.81       0.77
-ARRY      solar -16.34 14.89   0.27       0.05
- NEE  renew_dev   3.59  1.42   0.01       0.19
-CWEN  renew_dev   8.17  3.68   0.03       0.05
- ORA geothermal   4.62  4.16   0.27       0.39
-  MP     mining   1.65  7.36   0.82       0.87
- LAC     mining   3.30 14.63   0.82       0.70
-PPTA     mining   4.15  8.62   0.63       0.63
-EQIX datacenter   8.56  4.12   0.04       0.02
- DLR datacenter  11.04  3.60   0.00       0.01
- TAN      solar  -0.23  3.49   0.95       0.95
-ICLN      solar  -0.99  2.82   0.73       0.69
-GRID       grid   2.53  1.87   0.18       0.08
- XLU  renew_dev   4.46  1.65   0.01       0.04
- XLE   upstream  -4.82  2.53   0.06       0.09
-AMLP  pipelines   1.21  1.96   0.54       0.50
- XME     mining   0.40  2.96   0.89       0.95
+ PWR       grid   3.33  5.97   0.58       0.44
+MYRG       grid   4.15  4.72   0.38       0.42
+ GEV       grid  -5.45  5.04   0.28       0.30
+ ETN       grid   0.63  3.79   0.87       0.83
+HUBB       grid  -0.07  1.96   0.97       1.00
+ WMB  pipelines   3.67  3.99   0.36       0.23
+ KMI  pipelines   0.86  3.26   0.79       0.73
+  ET  pipelines   0.27  1.79   0.88       0.91
+ DTM  pipelines   6.16  2.81   0.03       0.05
+ LNG        lng  -1.33  4.20   0.75       0.68
+  VG        lng -10.18  4.81   0.03       0.21
+NEXT        lng   2.38  6.34   0.71       0.76
+ XOP   upstream  -5.74  2.50   0.02       0.05
+FSLR      solar  -2.95  6.59   0.65       0.62
+ NXT      solar  -0.35  6.91   0.96       0.95
+ARRY      solar -14.03 13.77   0.31       0.06
+ NEE  renew_dev   3.73  1.52   0.01       0.16
+CWEN  renew_dev   8.67  3.60   0.02       0.01
+ ORA geothermal   4.52  3.96   0.25       0.36
+  MP     mining   1.82  6.99   0.79       0.87
+ LAC     mining   2.48 13.36   0.85       0.78
+PPTA     mining   1.49  7.99   0.85       0.88
+EQIX datacenter   8.47  3.99   0.03       0.02
+ DLR datacenter  10.70  3.60   0.00       0.01
+ TAN      solar  -0.22  3.24   0.95       0.97
+ICLN      solar  -1.11  2.63   0.67       0.64
+GRID       grid   1.98  1.82   0.28       0.17
+ XLU  renew_dev   4.42  1.70   0.01       0.04
+ XLE   upstream  -4.95  2.38   0.04       0.06
+AMLP  pipelines   0.84  1.85   0.65       0.63
+ XME     mining  -0.26  2.89   0.93       0.97
 
 FIRMS/ETFs (mkt spec):
 unit      group  gamma    se  p_hc1  p_placebo
- PWR       grid   7.95  8.15   0.33       0.17
-MYRG       grid   8.34  6.06   0.17       0.16
- GEV       grid  -1.22  4.40   0.78       0.88
- ETN       grid   4.40  5.21   0.40       0.39
-HUBB       grid   0.77  2.29   0.73       0.85
- WMB  pipelines   5.52  5.81   0.34       0.12
- KMI  pipelines   2.51  4.52   0.58       0.44
-  ET  pipelines   1.76  3.20   0.58       0.50
- DTM  pipelines   7.70  3.78   0.04       0.02
- LNG        lng  -1.01  6.89   0.88       0.75
-  VG        lng  -6.15 13.12   0.64       0.56
-NEXT        lng   2.28  9.12   0.80       0.81
- XOP   upstream  -4.70  6.10   0.44       0.31
-FSLR      solar  -6.79  9.08   0.45       0.32
- NXT      solar   0.65  8.58   0.94       0.90
-ARRY      solar -10.41 15.98   0.51       0.21
- NEE  renew_dev   1.44  1.63   0.38       0.64
-CWEN  renew_dev   8.05  3.86   0.04       0.06
- ORA geothermal   6.06  3.96   0.13       0.26
-  MP     mining   1.81  7.46   0.81       0.86
- LAC     mining  -0.81 14.71   0.96       0.93
-PPTA     mining  -1.51  9.66   0.88       0.84
-EQIX datacenter   5.64  3.00   0.06       0.08
- DLR datacenter   8.92  2.35   0.00       0.03
- TAN      solar  -1.08  5.16   0.83       0.82
-ICLN      solar  -1.15  3.77   0.76       0.69
-GRID       grid   2.27  2.24   0.31       0.29
- XLU  renew_dev   2.09  1.12   0.06       0.37
- XLE   upstream  -4.43  4.92   0.37       0.18
-AMLP  pipelines   0.96  3.07   0.75       0.60
- XME     mining  -1.80  2.74   0.51       0.76
+ PWR       grid   5.68  7.81   0.47       0.30
+MYRG       grid   6.89  5.79   0.23       0.23
+ GEV       grid  -2.47  4.46   0.58       0.64
+ ETN       grid   3.01  5.13   0.56       0.51
+HUBB       grid   0.09  2.27   0.97       0.98
+ WMB  pipelines   4.68  5.42   0.39       0.14
+ KMI  pipelines   1.81  4.30   0.67       0.55
+  ET  pipelines   1.40  3.05   0.65       0.58
+ DTM  pipelines   6.74  3.54   0.06       0.03
+ LNG        lng  -1.14  6.43   0.86       0.72
+  VG        lng  -5.68 12.08   0.64       0.60
+NEXT        lng   2.57  8.49   0.76       0.74
+ XOP   upstream  -4.74  5.74   0.41       0.28
+FSLR      solar  -5.33  8.19   0.52       0.38
+ NXT      solar   2.43  8.22   0.77       0.75
+ARRY      solar  -7.63 14.79   0.61       0.35
+ NEE  renew_dev   1.67  1.62   0.30       0.53
+CWEN  renew_dev   8.44  3.70   0.02       0.03
+ ORA geothermal   5.80  3.75   0.12       0.25
+  MP     mining   1.79  7.03   0.80       0.86
+ LAC     mining  -1.58 13.41   0.91       0.89
+PPTA     mining  -4.00  8.97   0.66       0.66
+EQIX datacenter   5.62  2.80   0.04       0.09
+ DLR datacenter   8.66  2.26   0.00       0.03
+ TAN      solar  -0.47  4.75   0.92       0.90
+ICLN      solar  -1.03  3.42   0.76       0.70
+GRID       grid   1.67  2.18   0.44       0.39
+ XLU  renew_dev   2.14  1.15   0.06       0.35
+ XLE   upstream  -4.61  4.67   0.32       0.17
+AMLP  pipelines   0.63  2.89   0.83       0.68
+ XME     mining  -2.50  2.59   0.33       0.58
 
 N event days: 43  placebo windows: 185
