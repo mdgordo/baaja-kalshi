@@ -1,0 +1,14 @@
+ticker,label,role,trades,contracts,days_with_trade,med_spread_c,mid_start,mid_end,share_days_mid_moved_1pt_pre,share_days_mid_moved_1pt_event,duplicate_trades_dropped,status,result,rule
+USCLIMATE-2030,US meets its 2030 climate goal,outcome,114,1064.8,26,3.5,0.1805,0.21,0.335,0.023,5,active,,"If the US has 3317.5 million metric tonnes of CO2 emissions or fewer in a year by 2030, then the market resolves to Yes."
+EVSHARE-30JAN-30,"EVs above 30% of US car sales, Jan 2030",outcome,45,336.2,14,3.0,0.475,0.52,0.269,0.233,3,active,,"If the share of electric light-duty vehicles sold is above 30% in Jan 2030, then the market resolves to Yes."
+KXDATACENTER-30,Nuclear data center on a military base started by 2030,outcome,149,1684.7,33,4.0,0.495,0.595,0.26,0.372,0,active,,"If US starts the process of building a nuclear-powered data center on a military base before Jan 1, 2030, then the market resolves to Yes."
+KXWARMING-50,World passes 2°C before 2050,outcome,120,1047.2,30,4.0,0.665,0.725,0.273,0.186,2,active,,"If the annual global mean surface temperature anomaly has reached or exceeded +2.0°C above pre-industrial levels (1850-1900 average) in any calendar year before Jan 1, 2050, then the market resolves to Yes."
+USCLIMATE-2025,US met its 2025 climate goal,placebo,77,820.2,24,4.9,0.1135,0.0695,0.172,0.209,4,active,,"If the US has 4909.9 million metric tonnes of CO2 emissions or fewer in a year by 2025, then the market resolves to Yes."
+EUCLIMATE-2030,EU meets its 2030 climate goal,placebo,44,311.3,15,4.7,0.43200000000000005,0.4455,0.159,0.07,4,active,,"If the EU has reduced greenhouse gas emissions by 55% compared to the 1990 level by 2030, then the market resolves to Yes."
+INDIACLIMATE-30,India meets its 2030 climate goal,placebo,96,576.3,31,4.0,0.665,0.615,0.396,0.349,7,active,,"If India has reduced the emission intensity of its GDP by 45% relative to the 2005 level by 2030, then the market resolves to Yes."
+KXRATEPAYERLAW-26SEP-YES,Data-center power-cost standards become law in 2026,sibling,227,8765.0,40,6.0,0.255,0.97,,0.605,7,finalized,yes,"If a bill establishing data center power-cost standards has become law after Issuance and before Jan 1, 2027 (ET), then the market resolves to Yes."
+KX48ETAXCREDIT-26MAY,Solar investment tax credit (48E) reinstated by 2029,thin,11,129.1,7,,,,,,1,,,
+KXMEWIND-26AUG-27JUL01,Maine approves northern wind and transmission contracts,thin,7,108.2,4,,,,,,1,,,
+KXNJATL-26AUG-27JUL01,Interior terminates an Atlantic Shores offshore wind lease,thin,1,200.0,1,,,,,,0,,,
+KXFERCPJM-26JUL-27JAN01,FERC moves to break up PJM in 2026,thin,16,76.6,6,,,,,,0,,,
+KXSOLAR-26-50,At least 50 GW of US solar installed in 2026,thin,28,1321.9,10,,,,,,3,,,
