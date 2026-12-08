@@ -12,7 +12,7 @@ If *p* is the probability that the bill becomes law, a firm worth *V*₁ with it
 2. Abnormal return: AR<sub>it</sub> = r<sub>it</sub> − Σ<sub>k</sub> β̂<sub>ik</sub> f<sub>kt</sub> (pre-period intercept not carried forward)
 3. Event window, 2 Oct to 2 Dec 2026 (43 days): AR<sub>it</sub> = a<sub>i</sub> + γ<sub>i</sub> Δp<sub>t</sub> + u<sub>it</sub>, HC1 standard errors
 
-Here p<sub>t</sub> is the last Kalshi trade at or before the 4pm ET close. Three versions differ in the factors f<sub>kt</sub>: none, the S&P 500 alone, or full controls (S&P 500, semiconductors, change in the 10-year yield, oil, natural gas, and foreign industry peers, with European peers at t and t+1). A placebo slides the 43 actual Kalshi changes over all 185 stretches of the pre-period. An intraday test uses five-minute bars around the 11:47am Kalshi jump on 1 December 2026.
+Here p<sub>t</sub> is the last Kalshi trade at or before the 4pm ET close; when one order fills at several prices in the same instant (Kalshi gives the fills one timestamp), it is the price where the order ended. Three versions differ in the factors f<sub>kt</sub>: none, the S&P 500 alone, or full controls (S&P 500, semiconductors, change in the 10-year yield, oil, natural gas, and foreign industry peers, with European peers at t and t+1). A placebo slides the 43 actual Kalshi changes over all 185 stretches of the pre-period. An intraday test uses five-minute bars around the 11:47am Kalshi jump on 1 December 2026.
 
 ## Running it
 

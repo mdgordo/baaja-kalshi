@@ -2,7 +2,9 @@
 (iii) a daily series sampled at the US equity close (16:00 ET) for the BAAJA enactment contracts.
 Inputs: raw/kalshi/trades_*.json, candles_*_60.json. Outputs: data/kalshi_trades.csv, data/kalshi_hourly.csv, data/kalshi_daily.csv
 p definitions (all in probability units 0-1):
-  p_last : last trade price at/before 16:00 ET
+  p_last : last trade price at/before 16:00 ET. Kalshi stamps every fill of one order that sweeps several price levels
+           with the same timestamp, so tied fills are ordered in the sweep's direction (ascending price for a Yes taker,
+           descending for a No taker) and the last trade is where the sweep ended.
   p_vwap3: VWAP of trades in [13:00,16:00] ET that day; falls back to p_last if no trades in window
   p_mid  : bid/ask midpoint from the hourly candle ending 16:00 ET (NaN if spread > 0.10)
 """
@@ -24,7 +26,9 @@ tr = pd.concat(rows, ignore_index=True)
 tr["ts"] = pd.to_datetime(tr.created_time, utc=True).dt.tz_convert(TZ)
 tr["p"] = tr.yes_price_dollars.astype(float); tr["q"] = tr.count_fp.astype(float)
 assert tr.p.between(0, 1).all() and (tr.q > 0).all()
-tr = tr.sort_values(["ticker", "ts"])[["ticker", "ts", "p", "q", "taker_side", "trade_id"]]
+assert tr.groupby(["ticker", "ts"]).taker_side.nunique().max() == 1  # one order per timestamp
+tr["k"] = np.where(tr.taker_side == "yes", tr.p, -tr.p)
+tr = tr.sort_values(["ticker", "ts", "k"], kind="mergesort")[["ticker", "ts", "p", "q", "taker_side", "trade_id"]]
 tr.to_csv(DATA / "kalshi_trades.csv", index=False)
 print("trades by ticker:\n", tr.groupby("ticker").agg(n=("p", "size"), contracts=("q", "sum"), first=("ts", "min"), last=("ts", "max")))
 
@@ -47,7 +51,8 @@ hr.to_csv(DATA / "kalshi_hourly.csv", index=False)
 days = pd.date_range("2026-09-30", "2026-12-02", freq="D", tz=TZ)
 out = []
 for t in [MAIN, ALT]:
-    tt = tr[tr.ticker == t].set_index("ts").sort_index()
+    tt = tr[tr.ticker == t].set_index("ts")  # keep the sweep order set above; do not re-sort
+    assert tt.index.is_monotonic_increasing
     hh = hr[hr.ticker == t].set_index("end").sort_index()
     for d in days:
         close = d + pd.Timedelta(hours=16)
