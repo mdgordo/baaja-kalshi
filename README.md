@@ -1,6 +1,6 @@
 # Who wins from BAAJA? Stock prices and a prediction market
 
-Code and data for a prediction-market event study of the Bipartisan American Affordability and Jobs Act (BAAJA), the 2026 federal permitting overhaul. It lines up every trade in Kalshi's market on whether the bill would become law with prices for 24 stocks and funds in nine exposed industries: solar, geothermal, renewable developers, grid builders, gas pipelines, LNG exporters, oil and gas producers, mine developers and data centers.
+Code and data for a prediction-market event study of the Bipartisan American Affordability and Jobs Act (BAAJA), the 2026 federal permitting overhaul. It lines up every trade in Kalshi's market on whether the bill would become law with prices for 24 stocks and funds in nine exposed industries: solar, geothermal, renewable developers, grid builders, gas pipelines, LNG exporters, oil and gas producers, mine developers and data centers. A final section runs the same regression on eight other Kalshi markets, chiefly "Will the US meet its climate goals?", with placebo markets, plus a second Kalshi contract on the bill's data-center provision.
 
 **Write-up:** https://claude.ai/artifact/TiTiZvFNUHdVNcH8G1wbH1 (the same page is in `page/index.html`).
 
@@ -29,10 +29,13 @@ Python 3.11 with the packages in `requirements.txt`. Run from the repository roo
 | 7 | `python code/07_intraday.py raw/prices out data` | 1 December intraday windows |
 | 8 | `python code/08_export.py data out` | `out/page_data.json`, the results embedded in the page |
 | 9 | `python code/09_checks.py .` | Industry-gap tests, solar leave-outs, same-time-of-day and all-intraday-move checks |
+| 10 | `python code/10_get_kalshi_env.py raw/kalshi_env` | Downloads the other Kalshi markets: rules, trades (live and historical endpoints) and hourly bid/ask candlesticks |
+| 11 | `python code/11_env_markets.py raw/kalshi_env data out` | Climate and energy markets: γ on midpoints and last trades, placebo p-values, liquidity; `out/env_page_data.json` for the page |
 
 ## Data
 
 - `raw/kalshi/`: Kalshi API responses for the KXPERMITBILL contracts, as downloaded on 3 December 2026.
+- `raw/kalshi_env/`: Kalshi API responses for the other markets in the climate section (USCLIMATE, EVSHARE, DATACENTER, WARMING, EUCLIMATE, INDIACLIMATE, RATEPAYERLAW and five thin markets), as downloaded on 8 December 2026.
 - `raw/prices/`: **not included** apart from `universe.csv` (the ticker list), because Yahoo Finance's terms don't allow redistributing its prices. Step 3 downloads them again.
 - `data/`, `out/`: cleaned series and results, as used in the write-up.
 
@@ -41,3 +44,4 @@ Python 3.11 with the packages in `requirements.txt`. Run from the repository roo
 - Yahoo serves five-minute bars only for the last 60 days, so steps 7 and 9 can't be rerun from a fresh download after about late January 2027.
 - Yahoo's dividend-adjusted closes are revised over time, so re-downloaded daily prices can move the estimates slightly.
 - Prices run through the US close on 2 December 2026.
+- Kalshi serves trades older than a rolling cutoff (about 9 October 2026 when step 10 ran) only from `/historical/trades`, so step 10 downloads both endpoints and step 11 merges them on `trade_id`.
